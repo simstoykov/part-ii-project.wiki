@@ -1,1 +1,1 @@
-* [Talk by Martin on Kafka & my project](https://www.youtube.com/watch?v=v2RJQELoM6Y)
+* [Talk](https://www.youtube.com/watch?v=v2RJQELoM6Y) and a [paper](https://queue.acm.org/detail.cfm?id=3321612) by Martin on Kafka & my project
