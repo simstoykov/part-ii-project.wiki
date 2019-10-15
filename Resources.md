@@ -1,0 +1,1 @@
+* [Talk by Martin on Kafka & my project](https://www.youtube.com/watch?v=v2RJQELoM6Y)
