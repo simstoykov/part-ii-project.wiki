@@ -1,3 +1,7 @@
+## Questions
+
+* Can I have a snapshot isolation implementation which just sequences read transactions through the event log as the MVP, or is that too little? (it's basically uncreative OLEP implementation)
+
 ## 15 Oct 2019
 
 * He had a previous student who implemented OLEP
