@@ -3,7 +3,6 @@
 ## 21 Oct 2019
 
 Topics to discuss:
-
 1. Possible implementations of snapshot isolation - achievable goals with enough depth
    1. Can I have a snapshot isolation implementation which just sequences read transactions through the event log as the MVP, or is that too little? (it's basically an uncreative OLEP implementation)
    2. Discuss designs you have in mind
@@ -12,6 +11,37 @@ Topics to discuss:
    2. Are there any industry-standard ways of testing those transactions, which would be a good fit & his ideas on testability
 3. His thoughts on the current state of the proposal
 4. Single communication thread chat application with search functionality
+
+
+
+After:
+1. Good projects usually have simple core, with a lot of extensions around it, which looks like the case here, so try to exploit that.
+
+   1. Yes, that's good! (Here, long running read transactions will block writes and reads ofc)
+   2. The second design with multiple queues (and versions to go back) looks promising for now. Don't need to go in a loot of details in the proposal - just mention it with a few words. 
+   	* Messages could be tagged with a unique id, which kafka actually provides. This could be used as their version number across the systems. 
+   	* Keep in mind that you can substitute the event logs with RPC at some places.
+   3. A hybrid between the first 2 is a good idea too
+   4. Could also open read threads every X transactions/seconds, and rejects reads which don't have access to a consistent version of the data
+
+   In general, focus on providing snapshot isolation in read-only transactions, with no updates which are conditional on reads from other databases, as the core of the project.
+
+2. Tailor tests to specific usage. You don't want concurrency in tests (as discussed previously) - need to be able to set the system in a specific state.
+
+   1. A good feature is the length of a single transaction. In long-running ones like backups or analytics, the simple implementation will choke, which will show how good the second one (hopefully) is. 
+      - This could also be used when comparing with Open A/XA 2PC + 2PL solution, which will be sloooooow (expectedly). This test could be implemented with 2 PostgreSQL databases (since Lucene doesn't have a X/Open XA support), and it will be smashing it.
+   2. Ummmmmmm idk actually :/ Doesn't look like it from the nature of the project, but let's come back to this once we have implemented something
+
+3. It's alright. I can change the following things, and then send it to him for re-evaluation:
+
+   1. Think of better names for implementation 1 and 2.
+   2. Don't specify Redis explicitly - we are not sure it has versions control. In theory it could be implemented, but substitute that for "in-memory-cache"
+   3. Milestone 6 is in general optional (X/Open XA and more tests), but that's a good time to start and write the dissertation
+   4. I will be judged on the dissertation, not the code, so no need to polish to code
+   5. Major part of the dissertation should be discussing the trade-offs and the options. Back up any choices made. Everything should be a logical consequence of the other things, like a story.
+   6. Specify when you will write which chapters of the dissertation.
+
+4. The chat idea is fine. We can add other features to it like deleting messages (which we can't from the log). In general, it shouldn't be a proper application - just to expose the basic functionality. Could add some metadata to the messages which will only be stored in PostgreSQL (unread flag in a message/date and time when the message was sent)
 
 ## 15 Oct 2019
 
