@@ -22,6 +22,13 @@ Topics to discuss:
      * Connect it to Kafka (as a producer) 
      * Connect it to the storage systems (How? )
 
+After:
+1. It's good, do that
+2. Yes, separate components, then link them together on run time.
+   * Also separate separate storage systems in different components - logically they could be running on a different machine
+   * Have some shared library on which they all depend - put code like classes or spinningconsumers
+3. All good, could pass addresses as command line arguments - no need for clever discovery
+
 ## 21 Oct 2019
 
 Topics to discuss:
