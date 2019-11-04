@@ -1,37 +1,30 @@
 ## Outstanding Questions
 
 ## 04 Nov 2019
-
 Topics to discuss:
-
 1. The simple OLEP design
-
-   - Storage API -> modifications log -> consumer X -> executor X -> storage system X
-
-   - Different kind of consumers for testing purposes (SpinningConsumer & ManualConsumer)
-   - Read requests directed to the executors (RPC, Java RMI?)
-     - So I can keep the high level requests (like post message)
-
+   * Storage API -> modifications log -> consumer X -> executor X -> storage system X
+   * Different kind of consumers for testing purposes (SpinningConsumer & ManualConsumer)
+   * Read requests directed to the executors (RPC, Java RMI?)
+     * So I can keep the high level requests (like post message)
 2. Build
-
-   - Separate into components:
-     - StorageAPI
-     - Storage systems (built together?)
-     - Kafka?? Could be started from the terminal at this point
-   - Run
-   - Run Kafka
-     - Zookeeper
-     - Kafka itself
-   - Initialise the storage systems
-     - Initialise the connection with Kafka (as consumers)
-   - Initialise the StorageAPI component
-     - Connect it to Kafka (as a producer) 
-     - Connect it to the storage systems (How? )
+   * Separate into components:
+     * StorageAPI
+     * Storage systems (built together?)
+     * Kafka?? Could be started from the terminal at this point
+3. Run
+   * Run Kafka
+     * Zookeeper
+     * Kafka itself
+   * Initialise the storage systems
+     * Initialise the connection with Kafka (as consumers)
+   * Initialise the StorageAPI component
+     * Connect it to Kafka (as a producer) 
+     * Connect it to the storage systems (How? )
 
 ## 21 Oct 2019
 
 Topics to discuss:
-
 1. Possible implementations of snapshot isolation - achievable goals with enough depth
    1. Can I have a snapshot isolation implementation which just sequences read transactions through the event log as the MVP, or is that too little? (it's basically an uncreative OLEP implementation)
    2. Discuss designs you have in mind
@@ -44,15 +37,12 @@ Topics to discuss:
 
 
 After:
-
 1. Good projects usually have simple core, with a lot of extensions around it, which looks like the case here, so try to exploit that.
 
    1. Yes, that's good! (Here, long running read transactions will block writes and reads ofc)
    2. The second design with multiple queues (and versions to go back) looks promising for now. Don't need to go in a loot of details in the proposal - just mention it with a few words. 
-
-   - Messages could be tagged with a unique id, which kafka actually provides. This could be used as their version number across the systems. 
-   - Keep in mind that you can substitute the event logs with RPC at some places.
-
+     * Messages could be tagged with a unique id, which kafka actually provides. This could be used as their version number across the systems. 
+     * Keep in mind that you can substitute the event logs with RPC at some places.
    3. A hybrid between the first 2 is a good idea too
    4. Could also open read threads every X transactions/seconds, and rejects reads which don't have access to a consistent version of the data
 
