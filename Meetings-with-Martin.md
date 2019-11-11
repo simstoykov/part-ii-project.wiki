@@ -1,5 +1,12 @@
 ## Outstanding Questions
 
+## 11 Nov 2019
+Topics to discuss:
+1. Gradle + IntelliJ headaches
+   * His thoughts on the current state of the build
+   * Is it a bad idea to modify the build through the terminal and modify the code & run it through IntelliJ
+   * Should I spend more time on learning Gradle or should I hack something together and focus on writing the code
+
 ## 04 Nov 2019
 Topics to discuss:
 1. The simple OLEP design
