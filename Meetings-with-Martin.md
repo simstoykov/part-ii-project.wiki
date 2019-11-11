@@ -8,6 +8,17 @@ Topics to discuss:
    * Should I spend more time on learning Gradle or should I hack something together and focus on writing the code
 2. What things should I be keeping track of as I'm working in order to mention in the dissertation (agile burndown charts, all the pivot points in the project)
 
+After:
+1. The integration could be problematic, yes
+   * Your main focus should be writing code - flatten things out, or do any other quick hack and start writing the main code
+   * Build through the terminal, write through IntelliJ - works
+   * Don't spend time on learning Gradle
+2. Nothing is mandatory, but think of what would be useful for when you start to write the dissertation
+   * [reflection] Could make a list of things to talk about - build, agile burndown... 
+   * Could start writing the **Introduction** and the **Motivation** chapters now. This has several bonuses:
+     * You are getting work done early - you will have enough time to polish them
+     * This will set the direction from the beginning. You know what you are working on and why. This way you are keeping your goal clear
+
 ## 04 Nov 2019
 Topics to discuss:
 1. The simple OLEP design
