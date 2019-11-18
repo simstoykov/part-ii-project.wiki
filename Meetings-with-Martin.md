@@ -1,6 +1,23 @@
-## Outstanding Questions
+## 18 Nov 2019
+
+Topics to discuss:
+
+1. His thoughts on what I currently have
+2. How to get a unique ID for messages from Kafka? I'm not using any key currently
+3. Logging library to use
+4. How will the testing application look like
+   * Console application or UI for nice pictures
+5. Tests
+   - Focus on correctness tests for now, and evaluate performance after implementing serialized reads
+   - Will slow down PSQL on purpose
+     - ManualConsumer - failing test
+     - Seconds delay consumer - to use in the application
+6. Build
+   * there must be a cleverer way to build the 3 components in order (tasks?)
+   * Is it worth it to start Kafka through the build
 
 ## 11 Nov 2019
+
 Topics to discuss:
 1. Gradle + IntelliJ headaches
    * His thoughts on the current state of the build
