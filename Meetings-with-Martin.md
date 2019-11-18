@@ -16,6 +16,22 @@ Topics to discuss:
    * there must be a cleverer way to build the 3 components in order (tasks?)
    * Is it worth it to start Kafka through the build
 
+After:
+
+1. Fine, but work harder
+   * The ad hoc ser de is fine ish for now. Not great, but fine.
+2. Different consumer groups + record.offset()
+3. SLF4J is the specification, look it up in gradle (substitute testCompile with compile/implementation)
+4. Simple UI is good for pics, yes, but don't put too much effort into it
+5. Yes, focus on correctness. It's worth including them in the build.
+   * [self] Use the time to learn Gradle - it's a good skill to have!
+   * Could use JUnit for tests
+6. Could do, not necessarily, but [self] do it (if you have time)
+
+aside: idea + fail + contracting + idea + start up seems like a plan
+
+
+
 ## 11 Nov 2019
 
 Topics to discuss:
