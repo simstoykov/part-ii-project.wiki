@@ -1,3 +1,14 @@
+## 25 Nov 2019
+
+After:
+
+1. Implementation
+   * Could use a Kafka mock-up for testing. That way we won't care about timing distortions.
+   * No need to add screenshots for the ui.. it's ugly anyways :)
+   * Play around a bit with what you have - there are some bugs around + you will get a better feel of it
+2. In general
+   * Moments in which you are unsure how to do something are exactly the ones producing value for the dissertation text - it's worth writing few sentences down
+
 ## 18 Nov 2019
 
 Topics to discuss:
