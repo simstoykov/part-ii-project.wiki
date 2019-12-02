@@ -1,5 +1,27 @@
 ## 2 Dec 2019
 
+After:
+
+1. Yes. Could implement both, since I will have more things to talk about in the diss.
+
+   * Synchronisation
+     * (General knowledge) Event loop - subscribe to things, and check for actions to be performed on every iteration of the loop
+     * Could communicate with message passing. That is - use `java.util.concurrent `, e.g `ArrayBlockingQueue` 
+       * When PSQL sees a `Search&GetDetails`, it does a `.take()` until the HTTP server listening for Lucene requests posts in this queue
+       * `ConcurrentHashMap` is the way to manage state between threads
+   * Discuss event log vs. rpc/api requests
+     * consensus on ordering
+     * durability
+
+2. * Yes, that's what my project is about
+   * Yes, we a re doing that on the 27th at 10 am London Time
+   * Focus on:
+     1. implementation & trying things out. core logic, pipelines
+     2. Write the **Introduction** and **Preparation** - you have the knowledge for them
+     3. Read the [marking](<https://www.cl.cam.ac.uk/teaching/projects/PartIIProjectMarkingGuidelines3.pdf>)
+3. It's worth making the dissertation your main effort throughout the holidays.
+
+
 Before:
 
 1. Implementation
