@@ -1,3 +1,22 @@
+## 2 Dec 2019
+
+Before:
+
+1. Implementation
+   * Two different problems with search & get details query:
+     * If there are no modification queries - immutable data. In this case the problem is that one of the systems processes things faster than the other, hence we should just wait until
+     * There has been a mutation between the search & get details
+       * Block & wait for the other storage system. But if it is an HTTP server, then it will be in another thread. Hence some thread sync will be needed. Are there cleaner ways to do it?
+   * Async results back
+     * Open HTTP endpoint in the StorageAPI for each read query, to which Lucene & PSQL will connect and send the results back
+
+2. Logistics
+
+   * What my project is about: I want a notion of "read transaction" having a consistent view of the data, across all storage systems
+
+   - Could we sync up on my progress after the 20th of December
+   - What should I aim to do over the vacation
+
 ## 25 Nov 2019
 
 After:
