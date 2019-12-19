@@ -1,3 +1,8 @@
+## 27 Dec 2019
+
+1. Could we use automated theorem prover for consistency/isolation guarantees
+2. Steer requirements analysis into: portable approach for handling multiple storage systems with predefined query format
+
 ## 2 Dec 2019
 
 After:
