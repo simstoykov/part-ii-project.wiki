@@ -1,5 +1,34 @@
 ## 27 Dec 2019
 
+After:
+1. The main problem is formalizing and modelling the problem with logic. I could think about this. Mathematical properties of serializability:
+
+   * There exists a serial order of execution which leads to the same result
+
+   This is trivial in the serializing everything through the log because I actually have a serial order
+
+   In the Snapshot Isolation case it could be interesting - I will have 2 queues, a read and a write one, so I need to prove that there is a serial execution
+
+2. Multiple Storage System framework
+   * So in this hypothetical case, evaluation should also cover the power of description that my system provides - how do I prove it is usable for many (but.. how much) of the cases
+   * Having a third storage system is a good extension - it makes the problem more general
+   * At the core of my desire for this framework is not the framework itself, but more like the contribution and the purpose of the dissertation.
+     * My contribution is a survey into various methods of employing different storage systems, so that many people can borrow from the idea.
+     * It would be good if the work shows performance and ease of implementation measures.
+
+3. It's a well-designed API; it's benefits include composing multiple stream processors; giving each stream processor local state; and aggregation?
+
+4. Time-invariant tests (determinism) is a good ideal to aspire to - don't want a test to fail in 1 in 1000 cases. That said, in my case testing isn't the main part of the dissertation - they are just to convince myself that the system performs correctly so I can move on with the meat of it
+5. Additional: Similar designs & How people implement multiple storage systems together so far
+   * **Change data capture** - extract the CRUD stream to a database, and channel a copy to another storage system, for example an analytics system (this is well established and frequently used. might be worth researching it)
+   * **Event sourcing** - seems very similar to what we do. The focus is a bit different - the log is used for accountability or partial application of the events, not really for the consistency/isolation properties.
+   * People manage multiple storage systems badly - they don't care that much
+     * Do independent writes (e.g HTTP requests)
+     * They could be reordered which is a problem
+     * Martin might have mentioned this in the book (last chapter?); he also did some talks
+6. NEXT MEETING 14th of Jan (Tue), 11 am in the Computer Lab
+
+Before :
 1. Could we use automated theorem prover for consistency/isolation guarantees
 2. Add an extension: portable approach for handling multiple storage systems with predefined event/query format
 3. Thoughts on using `KafkaStreams` over `while(true) { poll }`
