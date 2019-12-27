@@ -3,7 +3,7 @@
 1. Could we use automated theorem prover for consistency/isolation guarantees
 2. Add an extension: portable approach for handling multiple storage systems with predefined event/query format
 3. Thoughts on using `KafkaStreams` over `while(true) { poll }`
-4. Difficulties when testing - StorageAPI is inherently multithreaded because of the asynchronous read results. Hence I can't use 
+4. Difficulties when testing - StorageAPI is inherently multithreaded because of the asynchronous read results. 
 
 ## 2 Dec 2019
 
