@@ -2,4 +2,5 @@
 * [Consistency in Distributed Systems](http://www.eurecom.fr/en/publication/5172/download/data-publi-5172.pdf) paper that discusses a declarative framework for description of consistency in distributed systems, among tools for consistency verification
 * [Wikipedia: Distributed transactions](https://en.wikipedia.org/wiki/Distributed_transaction)
 * [Command & QueRy Separation (CQRS)](https://martinfowler.com/bliki/CQRS.html)
-* [Event Sourcing in Confluent](https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/) - I especially like the difficulties explanation, as a generalized system would solve them 
+* [Event Sourcing in Confluent](https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/) - I especially like the difficulties explanation, as a generalized system would solve them
+* [Polyglot Persistence - critique and OLEP-like suggestion](https://www.harperdb.io/blog/polyglot-persistence) The holistic view of the data is actually the log
