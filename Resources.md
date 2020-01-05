@@ -6,3 +6,4 @@
 * [Polyglot Persistence - critique and OLEP-like suggestion](https://www.harperdb.io/blog/polyglot-persistence) The holistic view of the data is actually the log
 * [Netflix uses polyglot persistence](https://www.infoq.com/articles/polyglot-persistence-microservices/)
 * [Some paper on Polyglot persistence which might have useful references](https://www.mdpi.com/2078-2489/10/4/141/pdf)
+* [Critique](https://blog.yugabyte.com/why-distributed-sql-beats-polyglot-persistence-for-building-microservices/) for the polyglot persistence (mainly difficulty of maintenance)
