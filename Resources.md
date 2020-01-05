@@ -5,3 +5,4 @@
 * [Event Sourcing in Confluent](https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/) - I especially like the difficulties explanation, as a generalized system would solve them
 * [Polyglot Persistence - critique and OLEP-like suggestion](https://www.harperdb.io/blog/polyglot-persistence) The holistic view of the data is actually the log
 * [Netflix uses polyglot persistence](https://www.infoq.com/articles/polyglot-persistence-microservices/)
+* [Some paper on Polyglot persistence which might have useful references](https://www.mdpi.com/2078-2489/10/4/141/pdf)
