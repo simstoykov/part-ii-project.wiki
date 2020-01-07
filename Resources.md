@@ -8,3 +8,4 @@
 * [Some paper on Polyglot persistence which might have useful references](https://www.mdpi.com/2078-2489/10/4/141/pdf)
 * [Critique](https://blog.yugabyte.com/why-distributed-sql-beats-polyglot-persistence-for-building-microservices/) for the polyglot persistence (mainly difficulty of maintenance)
 * [LeanXcale transaction manager](http://lsd.ls.fi.upm.es/publications/transactional-processing-for-polyglot-persistence/at_download/file) - "Ultra scalable, full SQL, full ACID database". Could be worth exploring and comparing with, if that's possible
+* [Apache Calcite](https://en.wikipedia.org/wiki/Apache_Calcite) - SQL parser that LeanXcale uses
