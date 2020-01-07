@@ -1,3 +1,5 @@
+> I would suggest thinking about the narrative that you want in your dissertation. What is the question you are trying to answer, or the hypothesis you are trying to prove? How do your various experiments contribute to answering/testing it? And how do they all fit into a coherent story?
+
 ## 27 Dec 2019
 
 After:
