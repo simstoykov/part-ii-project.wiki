@@ -10,3 +10,4 @@
 * [LeanXcale transaction manager](http://lsd.ls.fi.upm.es/publications/transactional-processing-for-polyglot-persistence/at_download/file) - "Ultra scalable, full SQL, full ACID database". Could be worth exploring and comparing with, if that's possible
 * [Apache Calcite](https://en.wikipedia.org/wiki/Apache_Calcite) - SQL parser that LeanXcale uses
 * [Kafka Benchmark](https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines) - I'm utilizing Kafka's scalability capabilities which outperform databases' ones
+* [Debezium Connector](https://debezium.io/documentation/reference/1.0/connectors/postgresql.html) - data capture for PostgreSQL
