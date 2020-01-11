@@ -1,3 +1,4 @@
+* [OLEP](https://queue.acm.org/detail.cfm?id=3321612)
 * [Talk](https://www.youtube.com/watch?v=v2RJQELoM6Y) and a [paper](https://queue.acm.org/detail.cfm?id=3321612) by Martin on Kafka & my project
 * [Consistency in Distributed Systems](http://www.eurecom.fr/en/publication/5172/download/data-publi-5172.pdf) paper that discusses a declarative framework for description of consistency in distributed systems, among tools for consistency verification
 * [Wikipedia: Distributed transactions](https://en.wikipedia.org/wiki/Distributed_transaction)
