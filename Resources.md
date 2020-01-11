@@ -13,3 +13,4 @@
 * [Debezium Connector](https://debezium.io/documentation/reference/1.0/connectors/postgresql.html) - data capture for PostgreSQL
 * [Wikipedia: Federated Database System](https://en.wikipedia.org/wiki/Federated_database_system) - what I'm building!
 * [Federated Database & Polyglot Persistence](https://facility9.com/2011/03/building-our-own-federated-database/) discussion
+* [PostgreSQL's `PREPARE TRANSACTION`](https://www.postgresql.org/docs/current/sql-prepare-transaction.html) - for doing 2PC
