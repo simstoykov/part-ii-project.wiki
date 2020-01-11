@@ -16,3 +16,4 @@
 * [PostgreSQL's `PREPARE TRANSACTION`](https://www.postgresql.org/docs/current/sql-prepare-transaction.html) - for doing 2PC
 * [Medium article: How to do distributed transactions](https://medium.com/swlh/handling-transactions-in-the-microservice-world-c77b275813e0) (XA and SAGA, which is similar to mine) with cool links like [microservices.io](https://microservices.io/patterns/data/event-driven-architecture.html). Main focus is on Microservices, which is a good idea for my diss too
 * [XA transactions on top of LIXA](https://dzone.com/articles/microservices-and-distributed-transactions) - using 2PC and stuff. Could be nice to compare performance with
+* [Deadlocks](https://softwareengineering.stackexchange.com/questions/290917/what-is-the-most-accepted-transaction-strategy-for-microservices) are a problem with 2PC and synchronous resolution of distributed transactions
