@@ -14,4 +14,4 @@
 * [Wikipedia: Federated Database System](https://en.wikipedia.org/wiki/Federated_database_system) - what I'm building!
 * [Federated Database & Polyglot Persistence](https://facility9.com/2011/03/building-our-own-federated-database/) discussion
 * [PostgreSQL's `PREPARE TRANSACTION`](https://www.postgresql.org/docs/current/sql-prepare-transaction.html) - for doing 2PC
-* [Medium article: How to do distributed transactions](https://medium.com/swlh/handling-transactions-in-the-microservice-world-c77b275813e0) (XA and SAGA, which is similar to mine) with cool links like [microservices.io](https://microservices.io/patterns/data/event-driven-architecture.html)
+* [Medium article: How to do distributed transactions](https://medium.com/swlh/handling-transactions-in-the-microservice-world-c77b275813e0) (XA and SAGA, which is similar to mine) with cool links like [microservices.io](https://microservices.io/patterns/data/event-driven-architecture.html). Main focus is on Microservices, which is a good idea for my diss too
