@@ -19,4 +19,4 @@
 * [XA transactions on top of LIXA](https://dzone.com/articles/microservices-and-distributed-transactions) - using 2PC and stuff. Could be nice to compare performance with
 * [Deadlocks](https://softwareengineering.stackexchange.com/questions/290917/what-is-the-most-accepted-transaction-strategy-for-microservices) are a problem with 2PC and synchronous resolution of distributed transactions
 * [Ways to integrate multiple resources into a global transaction, using already established frameworks](http://blog.maxant.co.uk/pebble/2015/08/11/1439322480000.html)
-* [Stackoverflow discussion on how to implement distributed transactions (in the microservices world)](https://stackoverflow.com/questions/30213456/transactions-across-rest-microservices)
+* [Stackoverflow discussion](https://stackoverflow.com/questions/30213456/transactions-across-rest-microservices) on how to implement distributed transactions (in the microservices world)
