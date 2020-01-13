@@ -18,4 +18,5 @@
 * [Medium article: How to do distributed transactions](https://medium.com/swlh/handling-transactions-in-the-microservice-world-c77b275813e0) (XA and SAGA, which is similar to mine) with cool links like [microservices.io](https://microservices.io/patterns/data/event-driven-architecture.html). Main focus is on Microservices, which is a good idea for my diss too
 * [XA transactions on top of LIXA](https://dzone.com/articles/microservices-and-distributed-transactions) - using 2PC and stuff. Could be nice to compare performance with
 * [Deadlocks](https://softwareengineering.stackexchange.com/questions/290917/what-is-the-most-accepted-transaction-strategy-for-microservices) are a problem with 2PC and synchronous resolution of distributed transactions
-* [Something that might be useful](http://blog.maxant.co.uk/pebble/2015/08/11/1439322480000.html) and [this too](https://stackoverflow.com/questions/30213456/transactions-across-rest-microservices)
+* [Ways to integrate multiple resources into a global transaction, using already established frameworks](http://blog.maxant.co.uk/pebble/2015/08/11/1439322480000.html)
+* [Something that might be useful](https://stackoverflow.com/questions/30213456/transactions-across-rest-microservices)
