@@ -21,3 +21,4 @@
 * [Ways to integrate multiple resources into a global transaction, using already established frameworks](http://blog.maxant.co.uk/pebble/2015/08/11/1439322480000.html)
 * [Stackoverflow discussion](https://stackoverflow.com/questions/30213456/transactions-across-rest-microservices) on how to implement distributed transactions (in the microservices world)
 * [Compensating transactions pattern](https://docs.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction) by Microsoft, to use in a world of Ponies and Fairy Tales
+* Microsoft's **good** [Data Consistency article](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/dn589800(v=pandp.10)?redirectedfrom=MSDN)
