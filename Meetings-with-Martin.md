@@ -1,5 +1,37 @@
 > I would suggest thinking about the narrative that you want in your dissertation. What is the question you are trying to answer, or the hypothesis you are trying to prove? How do your various experiments contribute to answering/testing it? And how do they all fit into a coherent story?
 
+## 14 Jan 2020
+
+Before:
+#### From research:
+
+How related are the following terms to what I'm building:
+
+1. Polyglot persistence
+2. Heterogeneous database system
+3. Federated database system
+4. Distributed database
+5. An implementation of distributed transactions
+
+
+
+Polyglot persistence and distributed transactions often arise in microservice architecture. I think it would be cool to discuss this in my dissertation too. Thoughts?
+
+
+
+Thoughts on scrum for my project (in order to mention in the dissertation & actually stay more organised):
+
+1. Weekly sprints with weekly retros & next sprint plannings
+2. On each meeting discuss what I've done from the sprint goals
+3. On each meeting agree on goals for the next week
+
+Next week sprint:
+
+1. New design in which long reads don't slow down writes.
+   - Suggested implementation is serialize writes & read requests, but perform actual reads concurrently
+   - Requires both systems to take a snapshot of the data. How do I do that with Lucene?
+2. Diss writing goals
+
 ## 27 Dec 2019
 
 After:
