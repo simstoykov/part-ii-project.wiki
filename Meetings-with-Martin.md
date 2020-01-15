@@ -1,3 +1,7 @@
+## 21 Jan 2020
+Things:
+* Bigger thread pool for read-only requests
+
 ## 14 Jan 2020
 
 - How related are the following terms to what I'm building:
