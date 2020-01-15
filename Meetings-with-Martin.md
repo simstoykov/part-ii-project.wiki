@@ -1,6 +1,7 @@
 ## 21 Jan 2020
 Things:
-* Bigger thread pool for read-only requests
+* Bigger thread pool for read-only requests - could it be as large as possible?
+* I want to introduce something more complicated - unprepared communication between the storage systems, requiring a particular snapshot
 
 ## 14 Jan 2020
 
