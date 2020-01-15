@@ -2,6 +2,10 @@
 Things:
 * Bigger thread pool for read-only requests - could it be as large as possible?
 * I want to introduce something more complicated - unprepared communication between the storage systems, requiring a particular snapshot
+  * A central module that keeps track of each system's progress and discard sessions accordingly, so that even the system which is the slowest could access a snapshot of the data from that time at other system
+  * Keep a fixed number of the last snapshots (say, 100)
+  * Keep fixed number of equally spaced snapshots, and if something in between is needed, apply updates from the log (not possible with Lucene currently - can't write to the snapshot. could be possible with copying?)
+  * Keep 1st, 2nd, 4th, 8th, 16th ... snapshot, so that the further away it is, the slower it will be to recover it
 
 ## 14 Jan 2020
 
