@@ -6,6 +6,9 @@ Things:
   * Keep a fixed number of the last snapshots (say, 100)
   * Keep fixed number of equally spaced snapshots, and if something in between is needed, apply updates from the log (not possible with Lucene currently - can't write to the snapshot. could be possible with copying?)
   * Keep 1st, 2nd, 4th, 8th, 16th ... snapshot, so that the further away it is, the slower it will be to recover it
+* Evaluation
+  * HTTP API requests to StorageAPI vs invoking methods from code (leaning towards the latter)
+  * Is it worth implementing 2PC (and possibly Sagas), in order to evaluate them together with the OLEP architecture
 
 ## 14 Jan 2020
 
