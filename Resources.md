@@ -24,3 +24,4 @@
 * Microsoft's **good** [Data Consistency article](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/dn589800(v=pandp.10)?redirectedfrom=MSDN)
 * Microsoft's [Building a Polyglot System article](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/dn313279%28v%3dpandp.10%29)
 * [Idempotency patterns](https://blog.jonathanoliver.com/idempotency-patterns/) and an [article](https://blog.jonathanoliver.com/extending-nservicebus-avoiding-two-phase-commits/) for implementing distributed transactions with event messages 0'0
+* [History of Databases](https://www.quickbase.com/articles/timeline-of-database-history)
