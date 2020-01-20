@@ -13,6 +13,7 @@ Things:
 * Recommendations for clear (scientific) writing tutorials
 * Cursor Stability vs. Snapshot Isolation vs. Repeatable Read
 * Progress report - his thoughts on what I should mention & anything to get done by then
+* Dissertations to read (apart Jack's)
 
 ## 14 Jan 2020
 
