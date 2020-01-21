@@ -1,19 +1,34 @@
 ## 21 Jan 2020
 Things:
 * Discussion of the current design --- total order on updates, partial order on reads (with as many threads as I want for read executors)
+  * A: Cool. Yes, can keep as many threads as you want. But keep in mind that PostgreSQL opens a new  UNIX process for every Connection (tho need to check in Google again), so not too many
 * I want to introduce something more complicated - unprepared communication between the storage systems, requiring a particular snapshot
   * A central module that keeps track of each system's progress and discard sessions accordingly, so that even the system which is the slowest could access a snapshot of the data from that time at other system
   * Keep a fixed number of the last snapshots (say, 100)
   * Keep fixed number of equally spaced snapshots, and if something in between is needed, apply updates from the log (not possible with Lucene currently - can't write to the snapshot. could be possible with copying?)
   * Keep 1st, 2nd, 4th, 8th, 16th ... snapshot, so that the further away it is, the slower it will be to recover it
+    * A: It's alright to try and implement any one of those, as long as the underlying storage system supports it. Lucene, in our case, doesn't (afaik), and PostgreSQL, as it turns out, uses a combination of MVCC **AND LOCKS** to minimize the number of failed transactions. Even if it's a read-only transaction, it will do that.
+    * A: An idea is to introduce a third, in-memory persistent store, that can have as many snapshots as you want (because every transaction results in a new snapshot). This also introduces a new storage system, which is good since it shows that the architecture is extendable. Look into "Java functional data structures", and specifically VAVR (only looked at it briefly)  
 * Evaluation
+  * A: Design tests and test settings with a certain story in mind. Could compare vanilla OLEP, serialized reads and concurrent serialized reads for performance, for example
   * HTTP API requests to StorageAPI vs invoking methods from code (leaning towards the latter)
+    * A: No need to add another layer of indirection for the testing.
   * Is it worth implementing 2PC (and possibly Sagas), in order to evaluate them together with the OLEP architecture
+    * A: As it turns out, both 2PC and Sagas are not exactly convenient implementations of polyglot persistence. This is because 2PC only solves the atomicity problem (and has problems with reordering and deadlocks), whereas the Saga pattern is too broadly defined and is actually application-specific (to implement the compensating transactions) 
   * Is it worth installing this architecture on multiple servers and running evaluation like that?
+    * A: Didn't ask :(
 * Progress report - his thoughts on what I should mention & anything to get done by then
+  * A: You will figure it out; no need to put too much effort into it.
 * Recommendations for clear (scientific) writing tutorials
+  * A: There is a course for scientific writing for graduates (or postgrads)
+  * A: Keep the reader in mind. You are trying to introduce them to a graph of topics, so pick a sequential ordering (topsort)
+  * A: Try to be as straightforward as possible - no passive for example; mainly present tense ...
 * Dissertations to read (apart from Jack's)
+  * A: Top dissertations at the lab (could be found from the CL page), but nothing specifically
 * Cursor Stability vs. Snapshot Isolation vs. Repeatable Read
+  * A: Cursor Stability you don't care about, but it's mainly - the things you read won't change. That is, nothing will change under the cursor.
+  * A: Snapshot Isolation still has problems in the face of phantoms and search predicates (e.g trying to enforce the uniqueness of a user - impossible with plain snapshot isolation)
+  * A: Repeatable Read is defined for database implementations using locks, and that is, hold a lock of something which you've read or written until the end. This and SI are subtly different (but both might exhibit rejected transactions)
 
 ## 14 Jan 2020
 
