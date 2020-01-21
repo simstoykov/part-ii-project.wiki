@@ -10,10 +10,10 @@ Things:
   * HTTP API requests to StorageAPI vs invoking methods from code (leaning towards the latter)
   * Is it worth implementing 2PC (and possibly Sagas), in order to evaluate them together with the OLEP architecture
   * Is it worth installing this architecture on multiple servers and running evaluation like that?
-* Recommendations for clear (scientific) writing tutorials
-* Cursor Stability vs. Snapshot Isolation vs. Repeatable Read
 * Progress report - his thoughts on what I should mention & anything to get done by then
+* Recommendations for clear (scientific) writing tutorials
 * Dissertations to read (apart from Jack's)
+* Cursor Stability vs. Snapshot Isolation vs. Repeatable Read
 
 ## 14 Jan 2020
 
