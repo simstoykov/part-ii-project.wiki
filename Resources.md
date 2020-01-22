@@ -26,3 +26,4 @@
 * [Idempotency patterns](https://blog.jonathanoliver.com/idempotency-patterns/) and an [article](https://blog.jonathanoliver.com/extending-nservicebus-avoiding-two-phase-commits/) for implementing distributed transactions with event messages 0'0
 * [History of Databases](https://www.quickbase.com/articles/timeline-of-database-history)
 * [Kafka - don't fear the filestytem](https://kafka.apache.org/documentation/#design_filesystem)
+* [Kafka config docs](https://kafka.apache.org/documentation/#producerconfigs) - Check the "retries" one. It describes a case in which messages could be reordered.
