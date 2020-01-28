@@ -1,3 +1,16 @@
+## 28 Jan 2020
+Things:
+
+* Evaluation
+  * Testing on 1 machine vs many - storage systems slow down each other
+  * There are many different variations of the project, all in different folders. Would it be worth spending time to unify everything (e.g making global interfaces that specific implementations implement)
+* Read past dissertations
+  * I feel my project is not at the right stage for me to begin writing. The dissertations I read described great project in a simple & clear way, whereas I'm trying to make my project sound harder.
+* At what stage are we right now, and what would be the right goals to set
+  * Am I ready to begin writing - it didn't feel like it
+  * In terms of implementation, how much more should I aim for in order for it to constitute a decent dissertation
+
+
 ## 21 Jan 2020
 Things:
 * Discussion of the current design --- total order on updates, partial order on reads (with as many threads as I want for read executors)
