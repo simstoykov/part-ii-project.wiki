@@ -3,12 +3,31 @@ Things:
 
 * Evaluation
   * Testing on 1 machine vs many - storage systems slow down each other
+    * A: Could do, so they don't slow each other down mutually. Think about it later, when you know how much "free" time you will have.
   * There are many different variations of the project, all in different folders. Would it be worth spending time to unify everything (e.g making global interfaces that specific implementations implement)
+    * A: Yes. Especially for code copying.
 * Read past dissertations
   * I feel my project is not at the right stage for me to begin writing. The dissertations I read described great project in a simple & clear way, whereas I'm trying to make my project sound harder.
+    * A: The reason for that might be that you don't have a clear enough picture in your head. What I'm implementing is as challenging as understanding where the project fits. It could be expected that writing will exacerbate my lack of understanding it.
 * At what stage are we right now, and what would be the right goals to set
   * Am I ready to begin writing - it didn't feel like it
+    * A: Maybe not completely, but that doesn't mean you can't write the things you know currently. It is a good drive for what the project needs too! Combining one with the other seems like a good plan, otherwise you get tired easily anyways.
   * In terms of implementation, how much more should I aim for in order for it to constitute a decent dissertation
+    * A: Martin said he is not worried about the implementation - more about the write up.
+
+Some things after the meeting:
+
+* "Most people fall down because of the quality of their write up"
+* To put it mildly, my write up has "quite a lot of potential" (add diagrams)
+* Gaps in my understanding - main issue in writing
+  * His book would be the main source, as well as the references it cites
+  * Existing ways to make transactions serializable: 
+    * 2PL, going hand in hand with 2PC
+    * Actually executing them serially (or at least those that can cause races) - HStore, VoltDB. Could argue that mine is similar too (although snapshots go into OCC)
+    * OCC + serializability check - FoundationDB & PostgreSQL
+  * I don't need to read every word of every paper - it's enough to skim, jump around and get the gist of things
+  * If I have questions, I should email him
+* Could make a big deal comparing with XA transactions (2PC + actually making them serial)
 
 
 ## 21 Jan 2020
