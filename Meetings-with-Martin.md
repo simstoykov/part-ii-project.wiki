@@ -5,7 +5,7 @@ Things:
   * Testing on 1 machine vs many - storage systems slow down each other
     * A: Could do, so they don't slow each other down mutually. Think about it later, when you know how much "free" time you will have.
   * There are many different variations of the project, all in different folders. Would it be worth spending time to unify everything (e.g making global interfaces that specific implementations implement)
-    * A: Yes. Especially for code copying.
+    * A: Yes. Especially for code copying. It would be cool to write about it in the text too
 * Read past dissertations
   * I feel my project is not at the right stage for me to begin writing. The dissertations I read described great project in a simple & clear way, whereas I'm trying to make my project sound harder.
     * A: The reason for that might be that you don't have a clear enough picture in your head. What I'm implementing is as challenging as understanding where the project fits. It could be expected that writing will exacerbate my lack of understanding it.
