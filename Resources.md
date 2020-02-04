@@ -29,3 +29,4 @@
 * [Kafka config docs](https://kafka.apache.org/documentation/#producerconfigs) - Check the "retries" one. It describes a case in which messages could be reordered.
 * [Postgres docs - process per connection](https://www.postgresql.org/docs/current/connect-estab.html)
 * [HAT not CAP](http://www.bailis.org/papers/hat-hotos2013.pdf)
+* Martin's book p. 360 at the mid-bottom shortly mentions homogeneous vs heterogeneous distributed transactions
