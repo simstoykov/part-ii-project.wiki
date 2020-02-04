@@ -30,3 +30,4 @@
 * [Postgres docs - process per connection](https://www.postgresql.org/docs/current/connect-estab.html)
 * [HAT not CAP](http://www.bailis.org/papers/hat-hotos2013.pdf)
 * Martin's book p. 360 at the mid-bottom shortly mentions homogeneous vs heterogeneous distributed transactions
+* Martin's book: "Distributed transactions thus have a tendencey of amplifying failures, which runs counter to our goal of building fault-tolerant systems."
