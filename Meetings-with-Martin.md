@@ -2,7 +2,8 @@
 
 Things:
 
-* What is meant by "At present, the Online Event Processing approach does not provide isolation for read requests that are sent directly to data stores"? Is it that state in the middle of a transaction could be exposed (e.g multi-object updates in a database that don't support them)? Or is it that changes might not be reflected in all databases - this looks more like a linearizability. 
+* What is meant by "At present, the Online Event Processing approach does not provide isolation for read requests that are sent directly to data stores"? Is it that state in the middle of a transaction could be exposed (e.g multi-object updates in a database that don't support them)? Or is it that changes might not be reflected in all databases - this looks more like a linearizability.
+* Adding timestamps to requests so that, consecutive requests know which snapshot to read from
 
 ## 28 Jan 2020
 Things:
