@@ -1,3 +1,7 @@
+## 11 Feb 2020
+Things:
+* Could we argue that OLEP is a cheaper alternative for atomic commit because it leaves the disk writes to another system?
+
 ## 4 Feb 2020
 
 Things:
