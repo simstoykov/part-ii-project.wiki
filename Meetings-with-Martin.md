@@ -1,13 +1,15 @@
 ## 11 Feb 2020
 Things:
 * Could we argue that OLEP is a cheaper alternative for atomic commit because it leaves the disk writes to another system?
-* I think I'm not doing OLEP, but Event sourcing (for now). Should consider adding a verifier.
+* I think I'm not doing OLEP, but Event sourcing (for now). Discuss
 
 ## 4 Feb 2020
 
 Things:
 
 * What is meant by "At present, the Online Event Processing approach does not provide isolation for read requests that are sent directly to data stores"? Is it that state in the middle of a transaction could be exposed (e.g multi-object updates in a database that don't support them)? Or is it that changes might not be reflected in all databases - this looks more like a linearizability.
+   * A: Depends on whether you look at transactions as single-object (because you are touching different view of the same data - in this case is linearilizability), or multi-object (now we are talking about transactions).
+
 * Adding timestamps to requests so that, consecutive requests know which snapshot to read from and achieve linearizability, even if a system is behind. It's a way to keep track of what portion of the data has been observed already, so that a single transaction is linearizable.
 
 ## 28 Jan 2020
