@@ -1,7 +1,16 @@
 ## 11 Feb 2020
 Things:
-* Could we argue that OLEP is a cheaper alternative for atomic commit because it leaves the disk writes to another system?
+* Could we argue that OLEP is a cheaper alternative for atomic commit because it leaves the disk writes to another system? 
+  * A: In other words, you are asking where does the speed up come from. It's a bunch of things:
+    * Batching amortizes the cost of disk writes - Kafka could be set up to batch producer messages, or maybe when to persist them. Be careful tho - hypothetically there is the scenario in which PSQL consumes something, Kafka dies and loses a non-replicated record, and then Lucene is left на сухо (but this shouldn't happen in reality with Kafka)
+    *  The responsibility to persist transactions is shifted to Kafka. In this way, both the producer and the consumer don't have to persist stuff.
+    * The disk writes in this case are sequential - which might not be the case with 2PC
 * I think I'm not doing OLEP, but Event sourcing (for now). Discuss
+  * Event sourcing vs OLEP - it's more in the intent: Event sourcing's focus is on easier interpretation of system updates. 6 updates to different storage systems is way more cryptic than "a student has enrolled to a course". OLEP on the other hand uses it for atomicity and ordering guarantees
+* Evaluation
+  * Could think about evaluating in the cloud - there are some cases in which storage systems & kafka could slow each other down, because they are both using the OS disk pages, and writes will be slower
+  * A third storage system could be used for read/unread message flag. This would require a new type of event to be added to the system.
+* It's expected that writing will be difficult - better now than in April
 
 ## 4 Feb 2020
 
