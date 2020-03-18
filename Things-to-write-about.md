@@ -7,3 +7,11 @@
    100
   (1 row)
   ```
+
+## Metrics
+
+I decided to export and graph metrics in order to observe the performance of the system in real time.
+
+With Concurrent reads database:
+1. Lucene is slower, achieveing about 15 confirmations/sec, whereas postgres does 20 (for POST_MESSAGE only)
+2. The performance of the system with POST_MESSAGE only is significantly slower than when including all requests. The confirmation rates of the latter are about 1-2 per second.
