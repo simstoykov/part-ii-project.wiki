@@ -18,3 +18,8 @@ With Concurrent reads database:
     * 8 operations/second for both (because they wait for each other??) uniform distribution (without DELTEs)
     * 21 ops/s for PSQL and 16 ops/s for Lucene
 UPDATE: That was because I was using blocking calls to wait for answers. I changed them to futures, and this significantly improved ops/s to around 50 for both. This caused PSQL to reach around 100 sessions (for 2 mins of running) and contact wait times to reach about 8 seconds.
+
+## Design patterns
+* The database one
+* Observers (e.g. kafka consumer callbacks)
+* Strategy for load fakers
