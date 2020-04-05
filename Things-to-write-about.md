@@ -28,3 +28,5 @@ UPDATE: That was because I was using blocking calls to wait for answers. I chang
 * There are two types of resources being split - threads and connections (in PSQL).
 * My main goal was to make it so that the concurrent reads design allows for queries to progress even when some are super slow. This is a problem when the super slow ones take a snapshot of a limited number of snapshots.
 * I introduced an artificial delay in GET_ALL_MESSAGES (was slowest anyways), and observed that the productivity of the whole system decreases when the slow requests consume all connections. 
+
+#### Simple OLEP is twice as fast as Serialize-everything
